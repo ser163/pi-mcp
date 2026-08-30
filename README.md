@@ -2,14 +2,11 @@
 
 将 [Pi Coding Agent](https://pi.dev/)（省 token 的终端编码 agent）封装为 MCP server，任何 MCP 客户端（Hermes / OpenClaw）可直接调用 pi 编程。
 
-## 双实现
+## 实现
 
-| 实现 | 文件 | 说明 |
-|------|------|------|
-| **TypeScript**（pi 自举） | `ts/pi-mcp.ts` | 官方推荐方向，零依赖手写 JSON-RPC，`tsc` 编译，测试通过 |
-| **Python**（参考） | `pi-mcp.py` | 同一协议的 Python 版，零依赖 |
+**TypeScript**（pi 自举）：`ts/pi-mcp.ts` — 零依赖手写 JSON-RPC，`tsc` 编译，测试通过。
 
-两版行为一致：spawn `pi --mode rpc` 长驻进程、同 cwd 会话复用、任务级锁、超时自毁。
+行为：spawn `pi --mode rpc` 长驻进程、同 cwd 会话复用、任务级锁、超时自毁。
 
 ## 工具
 
