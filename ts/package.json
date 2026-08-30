@@ -1,0 +1,15 @@
+{
+  "name": "pi-mcp",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Pi Coding Agent 官方 RPC 模式桥接（TypeScript MCP server，零依赖）",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/node": "^24.0.0"
+  }
+}
